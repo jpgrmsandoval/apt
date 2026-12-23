@@ -4,27 +4,27 @@ Hash: SHA256
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 23 Dec 2026 08:27:29 +0000
+Date: Wed, 23 Dec 2026 09:39:13 +0000
 Description: Apps by jpgrms
 Label: jpgrmsandoval
 Origin: jpgrmsandoval
 Suite: stable
 MD5Sum:
- d5efb68d2e740bee989406f6b56c6faa              798 main/binary-amd64/Packages
- 5ef6df66406498dc05ce710f2ed7efec              526 main/binary-amd64/Packages.gz
+ a97bdc1e9ad2a787318fe156d1e3f1dc             1775 main/binary-amd64/Packages
+ 56cd975880d155939187abff8947da4d              984 main/binary-amd64/Packages.gz
 SHA1:
- cf0be6c1eecc03fbb94586549965ad3e20f7d411              798 main/binary-amd64/Packages
- 146db58d74676696141cab4a60afe8222eb1d4d9              526 main/binary-amd64/Packages.gz
+ d127387686d2965ed6a59f20206ec772630dcd09             1775 main/binary-amd64/Packages
+ 1389f46db7839a9dfd99f61aa88df64d4777151f              984 main/binary-amd64/Packages.gz
 SHA256:
- 1c16b51f82b676be4189a03d4ddd718e0bf0a70b4abf5dec3c1a33c1a33c7038              798 main/binary-amd64/Packages
- 58f0f5f17dee88f261ba0dfb3f4b324e5f5b716f126d2daeb12837c8f6fef6c8              526 main/binary-amd64/Packages.gz
+ 081f94ea05229574a99057ae8f3a540875899c1005d90e00f419003cd1a1962f             1775 main/binary-amd64/Packages
+ 5f09dbe08c1e255ebb623b0e2f06fde4632aaf25f622816198c74207b9b63607              984 main/binary-amd64/Packages.gz
 SHA512:
- b40a201fdbbbfccb864f555a5d643e57536f9036297c5996a59d85f5a513fc9649b910173b5921e0a8f6d5b0742b1004ffe506989c98670949abaf2fa1535bc8              798 main/binary-amd64/Packages
- 9b896ded9d89737c1a13d0a346c4ed82246d00a92f7f67c429cb3db85db6c36732673d309754cfffa51d798f68c81f7c49b10696f08b3fa2f285d00a9536c0a3              526 main/binary-amd64/Packages.gz
+ f4a9727dfd71d089d434c20a35613656360f898bb8978375807693680a71e5e5b9f779cda883d076ee7b04f4cb165cd09e34ca860f9e2bc875befd08ad82ccf6             1775 main/binary-amd64/Packages
+ 343ff971c0f5f65ccebe92c0c6ab12ae6ee71df8e479c2ccd852b39836a4c166a9d6f84297088a6f05aabf08af4e3146b72bd413efb49c1efa785ede61dcc2ff              984 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQQkqYZomFR1fu/OOs/BXnyXoTbDmgUCayuF8QAKCRDBXnyXoTbD
-mntUAQCX/sMBDrXMoRpkiptBc8Xa6cTfuhJnyJnlB0fG2WoWNQEA8PrJaSMRp3n1
-Q/IQxXyd2aHJ+4+q3MPHs61OALKRRw4=
-=Ti0R
+iHUEARYIAB0WIQQkqYZomFR1fu/OOs/BXnyXoTbDmgUCayuWwQAKCRDBXnyXoTbD
+mjK7AQC4EQIm84fYX1e+FOXuwuXfMOnm2InYeNFcczpqJpQoIAEA9Gh8Ve13Cn/f
+hMvq53Q0t+yffrgxjoGbQwm+WgnyXAY=
+=Ggoj
 -----END PGP SIGNATURE-----

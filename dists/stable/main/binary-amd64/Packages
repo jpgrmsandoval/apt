@@ -1,3 +1,24 @@
+Package: battle-tank-masters
+Architecture: all
+Version: 4.12.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 592
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.12.0_all.deb
+Size: 133332
+MD5sum: 974b94eb5704a23175c1405a61f1998e
+SHA1: 988ddb101dd656a95d193c21481b3a9134e9cd96
+SHA256: 4c3fd8e69d6f7f80e652a324995ca2bcee1652813c3e77105354546d3c84a75e
+SHA512: a2d8737b4097250e3b5291e9221da1dc86700062f3c63a3db71cd672c0b47c9bbad96472aa567556288a5c2629d5acad257e1af923fca3b97cbd4edf22fb6b2c
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
 Package: jpgrmsandoval-apt
 Architecture: all
 Version: 1.0
