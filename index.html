@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jpgrms apt repository</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+  code, pre { font-family: ui-monospace, monospace; }
+  pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; }
+  small { opacity: 0.75; }
+</style>
+</head>
+<body>
+<h1>jpgrms apt repository</h1>
+<p>Apps for Ubuntu on 64-bit PCs, installed and kept up to date with apt.</p>
+
+<h2>Set up, once</h2>
+<ol>
+  <li>Download <a href="pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_1.0_all.deb">jpgrmsandoval-apt_1.0_all.deb</a>.</li>
+  <li>In the folder you saved it to, run:
+    <pre>sudo apt install ./jpgrmsandoval-apt_1.0_all.deb
+sudo apt update</pre></li>
+</ol>
+<p>This adds one file, <code>/etc/apt/sources.list.d/jpgrmsandoval.sources</code>, and this
+repository's signing key:</p>
+<pre>24A9 8668 9854 757E EFCE  3ACF C15E 7C97 A136 C39A</pre>
+
+<h2>Apps</h2>
+<p>No apps yet.</p>
+<p>Updates then arrive with your normal system updates (Software Updater, or
+<code>sudo apt update</code> and <code>sudo apt upgrade</code>).</p>
+
+<h2>Good to know</h2>
+<ul>
+  <li>After upgrading to a new Ubuntu release, turn this repository back on in
+    <b>Software &amp; Updates</b> → <b>Other Software</b>. Ubuntu turns off other repositories while upgrading.</li>
+  <li>To remove an app: <code>sudo apt purge</code> followed by its name. The repository stays for your other apps.</li>
+  <li>To remove the repository: <code>sudo apt purge jpgrmsandoval-apt</code>. apt lists any apps that need it and asks before removing them too.</li>
+</ul>
+
+<p><small>Each app's license is in its package, under <code>/usr/share/doc</code>.</small></p>
+</body>
+</html>

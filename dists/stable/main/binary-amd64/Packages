@@ -1,0 +1,19 @@
+Package: jpgrmsandoval-apt
+Architecture: all
+Version: 1.0
+Priority: optional
+Section: misc
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Filename: pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_1.0_all.deb
+Size: 2040
+MD5sum: 40b265974a3fa31ad806310911efa524
+SHA1: acf6f90b41f58702d3f74dba51698bd9cff02503
+SHA256: 31cf956c6591bc66105652b411fa8fdf914f3fe0fe9faea36b9a6bb97cc6506e
+SHA512: 03ce35d6c430f5271cc6fc91440192d5be1f04afd8f77f0f73a16bae9cf664e72fe9095624a3c9ab9d8e3f0ab5194cd1c1f471a45c5607c13a6868af43ee6f10
+Description: apt repository for jpgrms's apps
+ Adds the apt repository https://jpgrmsandoval.github.io/apt and its
+ signing key, so apps installed from it are updated with your normal
+ system updates.
+ .
+ Removing this package removes the repository again.
+
