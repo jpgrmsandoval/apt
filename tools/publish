@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+# Publishes one or more .deb packages to this apt repository (GitHub Pages).
+#
+#   tools/publish PACKAGE.deb... [--no-push]
+#
+# Copies each package into pool/, rebuilds and signs the package index,
+# checks the signatures the way apt will, regenerates index.html, commits,
+# and pushes. Signing asks for the key's passphrase. --no-push does
+# everything except the push.
+set -euo pipefail
+
+KEY=24A986689854757EEFCE3ACFC15E7C97A136C39A
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+DIST=dists/stable
+URL=https://jpgrmsandoval.github.io/apt
+
+fail() { echo "publish: $*" >&2; exit 1; }
+
+push=true
+debs=()
+for arg in "$@"; do
+    case "$arg" in
+        --no-push) push=false ;;
+        -*) fail "unknown option: $arg" ;;
+        *) debs+=("$(realpath -e "$arg")") ;;
+    esac
+done
+[ ${#debs[@]} -ge 1 ] || fail "usage: tools/publish PACKAGE.deb... [--no-push]"
+[ -z "$(git -C "$ROOT" status --porcelain)" ] || fail "$ROOT has uncommitted changes"
+
+cd "$ROOT"
+published=()
+for deb in "${debs[@]}"; do
+    name=$(basename "$deb")
+    pkg=$(dpkg-deb -f "$deb" Package) || fail "$name is not a .deb package"
+    version=$(dpkg-deb -f "$deb" Version)
+    arch=$(dpkg-deb -f "$deb" Architecture)
+    [ "$name" = "${pkg}_${version}_${arch}.deb" ] || fail "$name should be named ${pkg}_${version}_${arch}.deb"
+    case "$arch" in all|amd64) ;; *) fail "$name: architecture $arch is not served here" ;; esac
+    pool="pool/main/${pkg:0:1}/$pkg"
+    mkdir -p "$pool"
+    if [ -e "$pool/$name" ]; then
+        cmp -s "$deb" "$pool/$name" || fail "$name was already published with other contents"
+    else
+        cp "$deb" "$pool/"
+    fi
+    published+=("$pkg $version")
+done
+
+mkdir -p "$DIST/main/binary-amd64"
+packages=$DIST/main/binary-amd64/Packages
+apt-ftparchive packages pool > "$packages"
+gzip -9nkf "$packages"
+
+# Build Release outside the folder it describes, so it does not list itself.
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+rm -f "$DIST/Release" "$DIST/InRelease" "$DIST/Release.gpg"
+apt-ftparchive \
+    -o APT::FTPArchive::Release::Origin=jpgrmsandoval \
+    -o APT::FTPArchive::Release::Label=jpgrmsandoval \
+    -o APT::FTPArchive::Release::Suite=stable \
+    -o APT::FTPArchive::Release::Codename=stable \
+    -o APT::FTPArchive::Release::Architectures=amd64 \
+    -o APT::FTPArchive::Release::Components=main \
+    -o APT::FTPArchive::Release::Description="Apps by jpgrms" \
+    release "$DIST" > "$work/Release"
+mv "$work/Release" "$DIST/Release"
+gpg --local-user "$KEY" --clearsign --output "$DIST/InRelease" "$DIST/Release"
+gpg --local-user "$KEY" --armor --detach-sign --output "$DIST/Release.gpg" "$DIST/Release"
+
+# Check the signatures the way apt will, with only the published key.
+gpg --dearmor < jpgrmsandoval-archive-key.asc > "$work/key.gpg"
+gpgv --keyring "$work/key.gpg" "$DIST/InRelease"
+gpgv --keyring "$work/key.gpg" "$DIST/Release.gpg" "$DIST/Release"
+
+python3 tools/make-index "$packages" "$KEY" > index.html
+touch .nojekyll
+
+git add -A
+msg="Publish $(IFS=,; echo "${published[*]}" | sed 's/,/, /g')"
+git commit -q -m "$msg"
+echo "Committed: $msg"
+if $push; then
+    git push -q origin main
+    git fetch -q origin
+    if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+        echo "GitHub sync: successful ($(git rev-parse --short HEAD)). Live shortly at $URL"
+    else
+        fail "GitHub sync FAILED: local and origin/main differ"
+    fi
+else
+    echo "Not pushed (--no-push)."
+fi

@@ -1,0 +1,12 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: jpgrmsandoval-apt
+Source: https://jpgrmsandoval.github.io/apt
+
+Files: *
+Copyright: 2026 jpgrms
+License: all-rights-reserved
+ Copyright (c) 2026 jpgrms. All rights reserved.
+ .
+ THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES
+ OR OTHER LIABILITY ARISING FROM ITS USE.

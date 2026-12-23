@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+# Added here rather than shipped as a file in /etc, so that removing the
+# package (not only purging it) takes the repository away again. An
+# existing file is left alone, so a repository the user turned off
+# (for example by Ubuntu's release upgrade) stays off after an update.
+SOURCES=/etc/apt/sources.list.d/jpgrmsandoval.sources
+if [ "$1" = configure ] && [ ! -e "$SOURCES" ]; then
+	install -m 644 /usr/share/jpgrmsandoval-apt/jpgrmsandoval.sources "$SOURCES"
+fi

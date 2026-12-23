@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Builds the jpgrmsandoval-apt package, which adds this repository and its
+# signing key to a machine. Every app published here depends on it.
+#
+#   tools/build-repo-package      -> dist/jpgrmsandoval-apt_VERSION_all.deb
+#
+# Bump tools/jpgrmsandoval-apt/VERSION before rebuilding a changed package.
+set -euo pipefail
+
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+SRC=$ROOT/tools/jpgrmsandoval-apt
+VERSION=$(tr -d '[:space:]' < "$SRC/VERSION")
+OUT=$ROOT/dist/jpgrmsandoval-apt_${VERSION}_all.deb
+
+stage=$(mktemp -d)
+trap 'rm -rf "$stage"' EXIT
+chmod 755 "$stage"
+
+install -d "$stage/DEBIAN"
+sed "s/@VERSION@/$VERSION/" "$SRC/control" > "$stage/DEBIAN/control"
+install -m 755 "$SRC/postinst" "$SRC/postrm" "$stage/DEBIAN/"
+
+install -d "$stage/usr/share/keyrings"
+gpg --dearmor < "$ROOT/jpgrmsandoval-archive-key.asc" > "$stage/usr/share/keyrings/jpgrmsandoval-archive-keyring.gpg"
+chmod 644 "$stage/usr/share/keyrings/jpgrmsandoval-archive-keyring.gpg"
+install -D -m 644 "$SRC/jpgrmsandoval.sources" "$stage/usr/share/jpgrmsandoval-apt/jpgrmsandoval.sources"
+install -D -m 644 "$SRC/copyright" "$stage/usr/share/doc/jpgrmsandoval-apt/copyright"
+
+mkdir -p "$ROOT/dist"
+dpkg-deb --root-owner-group -Zxz --build "$stage" "$OUT" >/dev/null
+echo "Built $OUT"

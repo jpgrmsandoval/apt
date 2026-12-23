@@ -1,0 +1,8 @@
+# jpgrms's apps. Added by the jpgrmsandoval-apt package.
+# To remove this repository, run: sudo apt purge jpgrmsandoval-apt
+Types: deb
+URIs: https://jpgrmsandoval.github.io/apt
+Suites: stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/jpgrmsandoval-archive-keyring.gpg
