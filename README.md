@@ -4,6 +4,10 @@ Apps by jpgrms for Ubuntu on 64-bit PCs, served by GitHub Pages.
 
 Install instructions: https://jpgrmsandoval.github.io/apt
 
+**Issues here are for the repository itself** (signing key, `apt update`
+errors, the setup package). Report bugs in an app on that app's own page,
+e.g. [Battle Tank Masters](https://github.com/jpgrmsandoval/battle-tank-masters-releases/issues).
+
 ## Maintaining it
 
 - `tools/build-repo-package` builds `jpgrmsandoval-apt`, the package that

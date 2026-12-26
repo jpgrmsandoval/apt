@@ -101,7 +101,10 @@ repository's signing key:</p>
   <li>To remove the repository: <code>sudo apt purge {SETUP}</code>. apt lists any apps that need it and asks before removing them too.</li>
 </ul>
 
-<p><small>Each app's license is in its package, under <code>/usr/share/doc</code>.</small></p>
+<p><small>Each app's license is in its package, under <code>/usr/share/doc</code>.
+Found a bug in an app? Report it on that app's own page, not here.
+Problems with this repository itself (signing key, <code>apt update</code> errors):
+<a href="https://github.com/jpgrmsandoval/apt/issues">report them here</a>.</small></p>
 </body>
 </html>""")
 
