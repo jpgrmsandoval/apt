@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 15:48:31 +0000
+Date: Wed, 30 Dec 2026 08:03:39 +0000
 Description: Apps by jpgrms
 Label: jpgrmsandoval
 Origin: jpgrmsandoval
 Suite: stable
 MD5Sum:
- af29e8536e514f67247c1be643571bad             2752 main/binary-amd64/Packages
- b7d42bb5abf3348ff50209f22afc7bc2             1181 main/binary-amd64/Packages.gz
+ 7b1579a086bfad576d636f422f42a4b0             3729 main/binary-amd64/Packages
+ daa9c06570e9f17f0947d37297d8e62f             1375 main/binary-amd64/Packages.gz
 SHA1:
- c11b5de2ea2a51010aa4526e6f26d748751a38b0             2752 main/binary-amd64/Packages
- 514a74e1e8fe2af76a795bb8e49c31518d7bdedc             1181 main/binary-amd64/Packages.gz
+ a4d7de79b2393488773746a11792522096e38b1d             3729 main/binary-amd64/Packages
+ 397229968edce2244ad0a185ec4f130978ad1953             1375 main/binary-amd64/Packages.gz
 SHA256:
- 8f4eecd99d3a934860cc79f604d749c5bbbec119079c1785ebaab444acdc72a5             2752 main/binary-amd64/Packages
- 02897558cda2ff7cd94721b360d352d2f6234bde2e98247dfa4bc757ba440407             1181 main/binary-amd64/Packages.gz
+ 19635d959fb2530be992e40c6928bb2e33ce7a6e7771764b7682c1b92529bfec             3729 main/binary-amd64/Packages
+ 35119aa90cf227be3b6b2aef4eba31dbfa78c4ceb9b6b5e74c6301604262e5b9             1375 main/binary-amd64/Packages.gz
 SHA512:
- 024031303b1b3abeb2e1ee5bb5b11cd320c2fffe15cab2a998e064247ef8ea45d0df2c300e553edd9490508d3082e525bb33b0d0f8478f6aa3187fc4664bf274             2752 main/binary-amd64/Packages
- 7d24af06184bffbec8866719cf619595fbcf0272b4a9cbfef213c474bf02b23b792e2c81bd953ba42f706a345dc33c0b0aa8cebdcd81f94770abfa321b98c1a2             1181 main/binary-amd64/Packages.gz
+ f999530592fbf009ab20adb37054e003e20bc2d4c3d468c3c1724910893934e98966716973b4617f1cca8b594e416831104ffecdc1af759c6b9f274bc7ae5971             3729 main/binary-amd64/Packages
+ 192acfb2587a46191d3ba513eec30d6ce0e85ca0b7c071e91e87feb02d8d2b4e903c5e366e112ba3fc52cf21efceabd4563670ea8e7b2216a65948053e20b787             1375 main/binary-amd64/Packages.gz
