@@ -1,0 +1,143 @@
+Package: battle-tank-masters
+Architecture: all
+Version: 4.12.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 592
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.12.0_all.deb
+Size: 133332
+MD5sum: 974b94eb5704a23175c1405a61f1998e
+SHA1: 988ddb101dd656a95d193c21481b3a9134e9cd96
+SHA256: 4c3fd8e69d6f7f80e652a324995ca2bcee1652813c3e77105354546d3c84a75e
+SHA512: a2d8737b4097250e3b5291e9221da1dc86700062f3c63a3db71cd672c0b47c9bbad96472aa567556288a5c2629d5acad257e1af923fca3b97cbd4edf22fb6b2c
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
+Package: battle-tank-masters
+Architecture: all
+Version: 4.13.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 604
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.13.0_all.deb
+Size: 134140
+MD5sum: 2a11e252e7adc35f4155a919f5b59082
+SHA1: d3a665aa154ecdba8a921dcde1d79cc3f187aee2
+SHA256: 0d4a8d423b601af8c5dc6ccf0701496999901d208db745e4a875ae370090ba48
+SHA512: c349f1d3bcc8e88268283c90bdd57dff136fb39a9091c8eed9d37ba87ac1e8ea5b640f5a2d1f9766a69ecd300f39a30801e5e13a04a19a7b975c2ebab1d9677b
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
+Package: battle-tank-masters
+Architecture: all
+Version: 4.14.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 616
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.14.0_all.deb
+Size: 136772
+MD5sum: 07d3f1aadf7894ba321b0f67a5e6c456
+SHA1: da281d374cd540232c7069b842d7c38749a8814e
+SHA256: bc19859ae362dc0c8aa655ee6983cd20ee13a7bd67864f18d252350d97dd26ea
+SHA512: 7db37d235d93b768cc16bd44e6128cc52ee6c53c33ca4f0d8038b14ed2cd296d87c5f4b6f6a0b899acd006da321b30260abbec00f8405c5de3912f46d001a12c
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
+Package: battle-tank-masters
+Architecture: all
+Version: 4.15.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 616
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.15.0_all.deb
+Size: 137168
+MD5sum: b2f6f10b2f843d53f901c4e1c7f2e15a
+SHA1: 5e9e8b824e6706be3a426d44032c994140fbd0d7
+SHA256: b7c08d8774f5ee30fb0f15eca15c42f5d05f9a96aa913485af67279fc4d2181e
+SHA512: 2e5334a0e06aef279a9be66178c069c9d942dbaf2c81dbbb901b146427a2cf15b53de7bf3ca3f19ecc17ea9596a924c42ff0fc9223d5bf6756570626fad5a102
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
+Package: battle-tank-masters
+Architecture: all
+Version: 4.15.1
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 616
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1.2), jpgrmsandoval-apt
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_4.15.1_all.deb
+Size: 137404
+MD5sum: 7021d678690b403e3aad97f548d9c2f3
+SHA1: a5635cb900516bdf0a2835db2b03c72ddfc83f70
+SHA256: d1da8cec91f4bbd8634ca2b713dbd76b06dbf3822af13ea1067ce1f2b1bedfcc
+SHA512: 71f44bf58396f33c5e7247825c11f3c979eacf2eb98047a8fd02fb4bf21f86e89de8ce47be0e8767b754b5a287951d8086cdd7385793deebef8f1b4bd083fed1
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
+Package: jpgrmsandoval-apt
+Architecture: all
+Version: 1.0
+Priority: optional
+Section: misc
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Filename: pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_1.0_all.deb
+Size: 2040
+MD5sum: 40b265974a3fa31ad806310911efa524
+SHA1: acf6f90b41f58702d3f74dba51698bd9cff02503
+SHA256: 31cf956c6591bc66105652b411fa8fdf914f3fe0fe9faea36b9a6bb97cc6506e
+SHA512: 03ce35d6c430f5271cc6fc91440192d5be1f04afd8f77f0f73a16bae9cf664e72fe9095624a3c9ab9d8e3f0ab5194cd1c1f471a45c5607c13a6868af43ee6f10
+Description: apt repository for jpgrms's apps
+ Adds the apt repository https://jpgrmsandoval.github.io/apt and its
+ signing key, so apps installed from it are updated with your normal
+ system updates.
+ .
+ Removing this package removes the repository again.
+
+Package: jpgrmsandoval-apt
+Architecture: all
+Version: 1.1
+Priority: optional
+Section: misc
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Filename: pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_1.1_all.deb
+Size: 2208
+MD5sum: 6809c3c6409da137bdc2665b540f50a0
+SHA1: 16166b49c6c550cbc8dd375d5a47ee243c81dc32
+SHA256: 64830b6a45e4ba95a57ec1afaa1b9f3b2da48859650b0fdb630e93f8a74ac11d
+SHA512: eb75a9c613bfd306d43d7de1a49434d3cf92083f4f5483d0663cac405d9ed192104abee27dda91981f6b57f895c4e650a9706c41e9f8dae6c0ce4a4cdcfd800d
+Description: apt repository for jpgrms's apps
+ Adds the apt repository https://jpgrmsandoval.github.io/apt and its
+ signing key, so apps installed from it are updated with your normal
+ system updates.
+ .
+ Removing this package removes the repository again.
+
