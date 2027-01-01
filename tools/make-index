@@ -75,7 +75,7 @@ def main():
 </head>
 <body>
 <h1>jpgrms apt repository</h1>
-<p>Apps for Ubuntu on 64-bit PCs, installed and kept up to date with apt.</p>
+<p>Apps for Ubuntu on 64-bit PCs (amd64) and 64-bit ARM computers (arm64), installed and kept up to date with apt.</p>
 
 <h2>Set up, once</h2>
 <ol>

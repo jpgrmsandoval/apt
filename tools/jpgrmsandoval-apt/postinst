@@ -6,6 +6,12 @@ set -e
 # existing file is left alone, so a repository the user turned off
 # (for example by Ubuntu's release upgrade) stays off after an update.
 SOURCES=/etc/apt/sources.list.d/jpgrmsandoval.sources
-if [ "$1" = configure ] && [ ! -e "$SOURCES" ]; then
-	install -m 644 /usr/share/jpgrmsandoval-apt/jpgrmsandoval.sources "$SOURCES"
+# Version 1.0's file (sha256 below) said "Architectures: amd64", which
+# hides arm64 packages; it is replaced only if nobody changed it.
+OLD_1_0=7ad763c78a4f0cbd75c1fb88aa61254e52dc703cfbd936e8ddcf776cbd189a25
+if [ "$1" = configure ]; then
+	if [ ! -e "$SOURCES" ] ||
+	   [ "$(sha256sum < "$SOURCES" | cut -d' ' -f1)" = "$OLD_1_0" ]; then
+		install -m 644 /usr/share/jpgrmsandoval-apt/jpgrmsandoval.sources "$SOURCES"
+	fi
 fi

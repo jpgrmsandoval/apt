@@ -13,6 +13,7 @@ KEY=24A986689854757EEFCE3ACFC15E7C97A136C39A
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DIST=dists/stable
 URL=https://jpgrmsandoval.github.io/apt
+ARCHES="amd64 arm64"
 
 fail() { echo "publish: $*" >&2; exit 1; }
 
@@ -36,7 +37,7 @@ for deb in "${debs[@]}"; do
     version=$(dpkg-deb -f "$deb" Version)
     arch=$(dpkg-deb -f "$deb" Architecture)
     [ "$name" = "${pkg}_${version}_${arch}.deb" ] || fail "$name should be named ${pkg}_${version}_${arch}.deb"
-    case "$arch" in all|amd64) ;; *) fail "$name: architecture $arch is not served here" ;; esac
+    case "$arch" in all|amd64|arm64) ;; *) fail "$name: architecture $arch is not served here" ;; esac
     pool="pool/main/${pkg:0:1}/$pkg"
     mkdir -p "$pool"
     if [ -e "$pool/$name" ]; then
@@ -47,10 +48,13 @@ for deb in "${debs[@]}"; do
     published+=("$pkg $version")
 done
 
-mkdir -p "$DIST/main/binary-amd64"
+# One index per architecture; Architecture: all packages go in each.
+for a in $ARCHES; do
+    mkdir -p "$DIST/main/binary-$a"
+    apt-ftparchive --arch "$a" packages pool > "$DIST/main/binary-$a/Packages"
+    gzip -9nkf "$DIST/main/binary-$a/Packages"
+done
 packages=$DIST/main/binary-amd64/Packages
-apt-ftparchive packages pool > "$packages"
-gzip -9nkf "$packages"
 
 # Build Release outside the folder it describes, so it does not list itself.
 work=$(mktemp -d)
@@ -61,7 +65,7 @@ apt-ftparchive \
     -o APT::FTPArchive::Release::Label=jpgrmsandoval \
     -o APT::FTPArchive::Release::Suite=stable \
     -o APT::FTPArchive::Release::Codename=stable \
-    -o APT::FTPArchive::Release::Architectures=amd64 \
+    -o APT::FTPArchive::Release::Architectures="$ARCHES" \
     -o APT::FTPArchive::Release::Components=main \
     -o APT::FTPArchive::Release::Description="Apps by jpgrms" \
     release "$DIST" > "$work/Release"
@@ -78,7 +82,7 @@ python3 tools/make-index "$packages" "$KEY" > index.html
 touch .nojekyll
 
 git add -A
-msg="Publish $(IFS=,; echo "${published[*]}" | sed 's/,/, /g')"
+msg="Publish $(printf '%s\n' "${published[@]}" | sort -u | paste -sd, - | sed 's/,/, /g')"
 git commit -q -m "$msg"
 echo "Committed: $msg"
 if $push; then
