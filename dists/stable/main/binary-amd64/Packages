@@ -124,6 +124,27 @@ Description: Battle Tank Masters: Defender of the Elements
  Saves (controls and high scores) are kept per user in
  ~/.local/share/battle-tank-masters and survive upgrades and removal.
 
+Package: battle-tank-masters
+Architecture: amd64
+Version: 6.1.0
+Priority: optional
+Section: games
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Installed-Size: 2696
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), curl, fontconfig, fonts-liberation2 | fonts-liberation, packages-jpgrms
+Filename: pool/main/b/battle-tank-masters/battle-tank-masters_6.1.0_amd64.deb
+Size: 966988
+MD5sum: 993b161cc062fd38e5a09483899d728f
+SHA1: 67cadf25f5d17adbe5fd63a4bce2df62ef97a4ee
+SHA256: 271d3d94a31cd1e2012427a391c80c2575e955784db175ba2c1d457e67ad4b3e
+SHA512: e30d068b431b45c330569602c692cb260064bb59ece86355a734baba1693d1e172a4da891e299f29b3b5a33f78c95c36c32dd61382908c8178f6161a031dc4a3
+Description: Battle Tank Masters: Defender of the Elements
+ A top-down tank battle game. Defend your base, destroy enemy tanks,
+ collect perks, and clear 5 stages to win. Keyboard or game controller.
+ .
+ Saves (controls and high scores) are kept per user in
+ ~/.local/share/battle-tank-masters and survive upgrades and removal.
+
 Package: jpgrmsandoval-apt
 Architecture: all
 Version: 1.0
