@@ -162,3 +162,44 @@ Description: apt repository for jpgrms's apps
  .
  Removing this package removes the repository again.
 
+Package: jpgrmsandoval-apt
+Architecture: all
+Version: 2.0
+Priority: optional
+Section: oldlibs
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Depends: packages-jpgrms
+Filename: pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_2.0_all.deb
+Size: 1544
+MD5sum: 0a64f1a4218e49c0ca0c0f138367fe04
+SHA1: f029ff6959055c4ef13ee927e735ad8ccb4fc2bf
+SHA256: 02075c9e96b4d98ddc2a27b31b69f527eaad2c6677672165cdb7a1428f1e955f
+SHA512: fdbf5d5ff9131f3ffa1fcac1ab3ecc60217a5b0be64aff02c4625dabcc3ba05339a084cda89c4891dfde29e394ebb61a2c7b57c5e86c92f02682f5315479df7f
+Description: transitional package - jpgrms's apps moved to packages-jpgrms
+ jpgrms's apps are now published at https://packages.jpgrms.com/deb,
+ set up by the packages-jpgrms package. This package moves a machine
+ over: it installs packages-jpgrms and removes the old repository entry
+ (https://jpgrmsandoval.github.io/apt).
+ .
+ It can be removed safely afterwards.
+
+Package: packages-jpgrms
+Architecture: all
+Version: 1.0
+Priority: optional
+Section: misc
+Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
+Provides: jpgrmsandoval-apt
+Filename: pool/main/p/packages-jpgrms/packages-jpgrms_1.0_all.deb
+Size: 2188
+MD5sum: cb71e310d6dacf85f9caaf4a1afec949
+SHA1: 32c38058ff176ea7e06bc6c5f47c96e13d53fd56
+SHA256: 4db8616d6437e38b6b5afdf1f5a3d87814bc949806d1e2eabceb5ea4b2675343
+SHA512: fb78a5b3d00bcbc45c3b27c2309bb4b02bf1f288963b219a2a7a2155a6c1327265b4eab4e63c94c3e0cddb842d481af7e92805e0db3cab478c3ba61c92c2841a
+Description: package repository for jpgrms's apps
+ Adds the apt repository https://packages.jpgrms.com/deb and its
+ signing key, so apps installed from it are updated with your normal
+ system updates.
+ .
+ Removing this package removes the repository again.
+

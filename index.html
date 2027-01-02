@@ -3,49 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>jpgrms apt repository</title>
+<title>jpgrms apt repository (moved)</title>
 <style>
   :root { color-scheme: light dark; }
   body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
-  code, pre { font-family: ui-monospace, monospace; }
-  pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; }
+  code { font-family: ui-monospace, monospace; }
   small { opacity: 0.75; }
 </style>
 </head>
 <body>
-<h1>jpgrms apt repository</h1>
-<p>Apps for Ubuntu on 64-bit PCs (amd64) and 64-bit ARM computers (arm64), installed and kept up to date with apt.</p>
-
-<h2>Set up, once</h2>
-<ol>
-  <li>Download <a href="pool/main/j/jpgrmsandoval-apt/jpgrmsandoval-apt_1.1_all.deb">jpgrmsandoval-apt_1.1_all.deb</a>.</li>
-  <li>In the folder you saved it to, run:
-    <pre>sudo apt install ./jpgrmsandoval-apt_1.1_all.deb
-sudo apt update</pre></li>
-</ol>
-<p>This adds one file, <code>/etc/apt/sources.list.d/jpgrmsandoval.sources</code>, and this
-repository's signing key:</p>
-<pre>24A9 8668 9854 757E EFCE  3ACF C15E 7C97 A136 C39A</pre>
-
-<h2>Apps</h2>
+<h1>This repository moved</h1>
+<p>jpgrms's apps are now at <a href="https://packages.jpgrms.com/"><b>packages.jpgrms.com</b></a>.</p>
 <ul>
-  <li><b>battle-tank-masters</b> 6.0.0 - Battle Tank Masters: Defender of the Elements
-    <pre>sudo apt install battle-tank-masters</pre></li>
+  <li><b>Already set up from here?</b> Nothing to do: your next <code>sudo apt upgrade</code>
+    (or Software Updater) moves you there by itself.</li>
+  <li><b>New here?</b> Follow the steps on <a href="https://packages.jpgrms.com/">packages.jpgrms.com</a>.</li>
 </ul>
-<p>Updates then arrive with your normal system updates (Software Updater, or
-<code>sudo apt update</code> and <code>sudo apt upgrade</code>).</p>
-
-<h2>Good to know</h2>
-<ul>
-  <li>After upgrading to a new Ubuntu release, turn this repository back on in
-    <b>Software &amp; Updates</b> → <b>Other Software</b>. Ubuntu turns off other repositories while upgrading.</li>
-  <li>To remove an app: <code>sudo apt purge</code> followed by its name. The repository stays for your other apps.</li>
-  <li>To remove the repository: <code>sudo apt purge jpgrmsandoval-apt</code>. apt lists any apps that need it and asks before removing them too.</li>
-</ul>
-
-<p><small>Each app's license is in its package, under <code>/usr/share/doc</code>.
-Found a bug in an app? Report it on that app's own page, not here.
-Problems with this repository itself (signing key, <code>apt update</code> errors):
-<a href="https://github.com/jpgrmsandoval/apt/issues">report them here</a>.</small></p>
+<p><small>Problems with the repository: <a href="https://github.com/jpgrmsandoval/packages/issues">report them here</a>.
+Bugs in an app: on that app's own page.</small></p>
 </body>
 </html>
