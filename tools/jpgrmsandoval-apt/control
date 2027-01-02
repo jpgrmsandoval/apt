@@ -2,11 +2,13 @@ Package: jpgrmsandoval-apt
 Version: @VERSION@
 Architecture: all
 Maintainer: jpgrms <197245927+jpgrmsandoval@users.noreply.github.com>
-Section: misc
+Section: oldlibs
 Priority: optional
-Description: apt repository for jpgrms's apps
- Adds the apt repository https://jpgrmsandoval.github.io/apt and its
- signing key, so apps installed from it are updated with your normal
- system updates.
+Depends: packages-jpgrms
+Description: transitional package - jpgrms's apps moved to packages-jpgrms
+ jpgrms's apps are now published at https://packages.jpgrms.com/deb,
+ set up by the packages-jpgrms package. This package moves a machine
+ over: it installs packages-jpgrms and removes the old repository entry
+ (https://jpgrmsandoval.github.io/apt).
  .
- Removing this package removes the repository again.
+ It can be removed safely afterwards.

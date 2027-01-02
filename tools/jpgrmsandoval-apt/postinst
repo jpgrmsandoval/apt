@@ -1,17 +1,9 @@
 #!/bin/sh
 set -e
 
-# Added here rather than shipped as a file in /etc, so that removing the
-# package (not only purging it) takes the repository away again. An
-# existing file is left alone, so a repository the user turned off
-# (for example by Ubuntu's release upgrade) stays off after an update.
-SOURCES=/etc/apt/sources.list.d/jpgrmsandoval.sources
-# Version 1.0's file (sha256 below) said "Architectures: amd64", which
-# hides arm64 packages; it is replaced only if nobody changed it.
-OLD_1_0=7ad763c78a4f0cbd75c1fb88aa61254e52dc703cfbd936e8ddcf776cbd189a25
+# Version 2.0 is the move to packages.jpgrms.com: packages-jpgrms (a
+# dependency, so already set up when this runs) added the new repository
+# entry, carrying over a turned-off state. The old entry goes.
 if [ "$1" = configure ]; then
-	if [ ! -e "$SOURCES" ] ||
-	   [ "$(sha256sum < "$SOURCES" | cut -d' ' -f1)" = "$OLD_1_0" ]; then
-		install -m 644 /usr/share/jpgrmsandoval-apt/jpgrmsandoval.sources "$SOURCES"
-	fi
+	rm -f /etc/apt/sources.list.d/jpgrmsandoval.sources
 fi
